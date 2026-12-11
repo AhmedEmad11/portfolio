@@ -43,6 +43,8 @@ const personJsonLd = {
   jobTitle: "Software Engineer",
   url: site.url,
   address: { "@type": "PostalAddress", addressLocality: "Cairo", addressCountry: "EG" },
+  telephone: site.phone,
+  email: site.email,
   sameAs: [site.linkedin, site.github],
 };
 

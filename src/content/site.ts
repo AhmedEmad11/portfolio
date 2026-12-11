@@ -12,6 +12,8 @@ export const site = {
   availability:
     "Open to full-time roles, remote work and freelance projects, based in Cairo (UTC+2)",
   email: "ahmeddemadd11@gmail.com",
+  phone: "+20 100 065 0208",
+  phoneHref: "tel:+201000650208",
   linkedin: "https://www.linkedin.com/in/ahmed-emad-5a82a4173",
   github: "https://github.com/AhmedEmad11",
   cv: "/Ahmed-Emad-Mahfouz-CV.pdf",

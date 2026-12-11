@@ -7,6 +7,7 @@ export function Footer() {
         <p>© 2026 {site.name}. Cairo, Egypt.</p>
         <ul className="flex flex-wrap gap-x-6 gap-y-2">
           <li><a className="hover:text-ink" href={`mailto:${site.email}`}>Email</a></li>
+          <li><a className="hover:text-ink" href={site.phoneHref}>{site.phone}</a></li>
           <li><a className="hover:text-ink" href={site.linkedin}>LinkedIn</a></li>
           <li><a className="hover:text-ink" href={site.github}>GitHub</a></li>
           <li><a className="hover:text-ink" href={site.cv}>CV (PDF)</a></li>

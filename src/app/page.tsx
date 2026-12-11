@@ -209,6 +209,9 @@ export default function Home() {
           <a href={`mailto:${site.email}`} className={btnPrimary}>
             {site.email}
           </a>
+          <a href={site.phoneHref} className={btnGhost}>
+            {site.phone}
+          </a>
           <a href={site.cv} className={btnGhost}>
             Download CV
           </a>
