@@ -27,9 +27,9 @@ export async function generateMetadata({ params }: PageProps<"/projects/[slug]">
       title: p.name,
       description: p.summary,
       url: `/projects/${p.slug}/`,
-      images: ["/opengraph-image"],
+      images: ["/og.png"],
     },
-    twitter: { card: "summary_large_image", images: ["/opengraph-image"] },
+    twitter: { card: "summary_large_image", images: ["/og.png"] },
   };
 }
 
