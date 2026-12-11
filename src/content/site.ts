@@ -2,7 +2,7 @@
 // the project READMEs. Do not add numbers or claims that are not there.
 
 export const site = {
-  url: "https://ahmed-emad.vercel.app",
+  url: "https://ahmed-emad-khaki.vercel.app",
   name: "Ahmed Emad Mahfouz",
   role: "Software engineer",
   headline:
