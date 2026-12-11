@@ -4,9 +4,9 @@
 export const site = {
   url: "https://ahmed-emad.vercel.app",
   name: "Ahmed Emad Mahfouz",
-  role: "Backend engineer",
+  role: "Software engineer",
   headline:
-    "Backend engineer (Python + Node.js/TypeScript) building LLM-powered features: agents, RAG, NL-to-SQL and MCP servers.",
+    "Software engineer (Python + Node.js/TypeScript) with 4+ years of backend work, building LLM applications: agents, RAG, NL-to-SQL and MCP servers.",
   summary:
     "4+ years of backend and full-stack work in Python (Django, FastAPI), Node.js/TypeScript and Next.js. Most recently R&D Software Engineer at Creative Automation, building the backend behind connected smart home products. My personal projects focus on LLM applications: a .NET RAG API on pgvector and a natural-language-to-SQL agent.",
   availability:

@@ -39,7 +39,7 @@ const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: site.name,
-  jobTitle: "Backend Engineer",
+  jobTitle: "Software Engineer",
   url: site.url,
   address: { "@type": "PostalAddress", addressLocality: "Cairo", addressCountry: "EG" },
   sameAs: [site.linkedin, site.github],
