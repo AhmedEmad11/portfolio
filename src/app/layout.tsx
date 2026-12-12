@@ -13,7 +13,7 @@ const instrument = Instrument_Serif({
   weight: "400",
 });
 
-const description = site.headline;
+const description = site.description;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
